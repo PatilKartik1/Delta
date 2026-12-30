@@ -6,9 +6,18 @@
     <title>Document</title>
   </head>
   <body>
-    <form action="/server.js">
-      <label for="fname">Fname:</label>
-      <input type="text" id="fname" placeholder="Name:" />
+    <form action="/server.js" method="get">
+      <div>
+        <label for="fname">Fname:</label>
+        <input type="text" id="fname" placeholder="Name:" name="fname" />
+      </div>
+      <br />
+      <div>
+        <label for="lname">Lname:</label>
+        <input type="text" id="lname" placeholder="lName:" name="lname" />
+        <br />
+      </div>
+      <button type="submit">Submit</button>
     </form>
   </body>
 </html>
