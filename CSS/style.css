@@ -1,0 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Playwrite+AU+VIC+Guides&display=swap");
+
+p {
+  font-family: "Playwrite AU VIC Guides", cursive;
+  font-weight: 900;
+  font-style: italic;
+  text-align: center;
+  font-size: medium;
+}
